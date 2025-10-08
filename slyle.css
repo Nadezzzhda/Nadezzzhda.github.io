@@ -1,0 +1,13 @@
+header {
+  color: red;
+}
+
+section {
+  font-size: 40px;
+}
+
+li,
+p {
+  color: goldenrod;
+  font-size: 25px;
+}
